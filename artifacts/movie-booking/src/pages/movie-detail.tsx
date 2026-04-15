@@ -72,7 +72,7 @@ export default function MovieDetail({ onSelectShowtime }: MovieDetailProps) {
         {/* Left Column: Details */}
         <div className="col-span-1 lg:col-span-2 space-y-12">
           <section>
-            <h2 className="text-2xl font-semibold mb-4 text-white">Synopsis</h2>
+            <h2 className="text-2xl font-semibold mb-4 text-white">Description</h2>
             <p className="text-white/70 leading-relaxed text-lg">
               {MOVIE_DATA.synopsis}
             </p>

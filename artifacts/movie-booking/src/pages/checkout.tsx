@@ -23,11 +23,9 @@ export default function Checkout({ selectedShowtime, selectedSeats, onReset }: C
     return null;
   }
 
-  const SEAT_PRICES: Record<string, number> = { A: 18.99, B: 14.99 };
-  const getPriceForSeat = (seatId: string) => SEAT_PRICES[seatId[0]] ?? MOVIE_DATA.ticketPrice;
-  const totalPrice = selectedSeats.reduce((sum, seat) => sum + getPriceForSeat(seat), 0);
-  const taxes = totalPrice * 0.08; // 8% fake tax
-  const finalTotal = totalPrice + taxes;
+  const totalPrice = 0;
+  const taxes = 0;
+  const finalTotal = 0;
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -155,7 +153,7 @@ export default function Checkout({ selectedShowtime, selectedSeats, onReset }: C
                 data-testid="btn-pay"
                 className="w-full py-6 mt-4 text-lg font-bold shadow-[0_0_20px_rgba(245,166,35,0.15)]"
               >
-                Pay ${finalTotal.toFixed(2)}
+                Confirm Free Booking
               </Button>
             </form>
           </div>
@@ -191,16 +189,16 @@ export default function Checkout({ selectedShowtime, selectedSeats, onReset }: C
 
                 <div className="space-y-3 pt-6 border-t border-white/10 text-sm">
                   <div className="flex justify-between text-white/60">
-                    <span>Tickets ({selectedSeats.length} × ${MOVIE_DATA.ticketPrice})</span>
-                    <span>${totalPrice.toFixed(2)}</span>
+                    <span>Tickets ({selectedSeats.length})</span>
+                    <span>Free</span>
                   </div>
                   <div className="flex justify-between text-white/60">
                     <span>Taxes & Fees</span>
-                    <span>${taxes.toFixed(2)}</span>
+                    <span>Free</span>
                   </div>
                   <div className="flex justify-between text-lg font-bold text-white pt-3 border-t border-white/10 mt-3">
                     <span>Total</span>
-                    <span className="text-primary">${finalTotal.toFixed(2)}</span>
+                    <span className="text-primary">Free</span>
                   </div>
                 </div>
               </div>

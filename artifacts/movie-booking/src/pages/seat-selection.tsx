@@ -17,14 +17,14 @@ const SEAT_CATEGORIES = [
     label: "PREMIUM",
     rowLabel: "A",
     seats: ["A1", "A2", "A3", "A4", "A5"],
-    price: 18.99,
+    price: 0,
     color: "premium",
   },
   {
     label: "GOLD",
     rowLabel: "B",
     seats: ["B1", "B2", "B3", "B4", "B5"],
-    price: 14.99,
+    price: 0,
     color: "gold",
   },
 ];
@@ -103,7 +103,7 @@ export default function SeatSelection({ selectedShowtime, selectedSeats, onSeats
                 >
                   {category.label}
                 </span>
-                <span className="text-xs text-white/40 font-mono">Rs. {category.price.toFixed(2)}</span>
+                <span className="text-xs text-white/40 font-mono">Free</span>
               </div>
 
               {/* Row label + seats */}
@@ -191,7 +191,7 @@ export default function SeatSelection({ selectedShowtime, selectedSeats, onSeats
           <div className="flex items-center gap-5">
             <div className="text-right">
               <p className="text-xs text-white/40 mb-0.5">Total</p>
-              <p className="text-xl font-bold text-white">Rs. {totalPrice.toFixed(2)}</p>
+              <p className="text-xl font-bold text-white">Free</p>
             </div>
             <Button
               size="lg"
