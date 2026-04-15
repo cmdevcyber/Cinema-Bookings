@@ -4,7 +4,7 @@ export const MOVIE_DATA = {
   rating: "PG-13",
   duration: "2h 49m",
   year: "2026",
-  tagline: "The stars are calling. Answer them.",
+  tagline: "POWER HOUSE",
   synopsis: "COOLIE REMAKE a film directed by GOWSHIK in 2026. This has been directed and edited in single day. This film was fully supported and produced by Aravind Rajappan.",
   cast: ["GOWSHIK", "THARUN", "ARSHIT", "NISHIKA"],
   ticketPrice: 0,
