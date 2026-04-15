@@ -1,5 +1,5 @@
 export const MOVIE_DATA = {
-  title: "Interstellar: Reborn",
+  title: "Coolie Remake Re-Release",
   genre: "Sci-Fi / Adventure",
   rating: "PG-13",
   duration: "2h 49m",
