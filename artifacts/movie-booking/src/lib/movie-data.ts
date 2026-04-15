@@ -22,7 +22,7 @@ export const MOVIE_DATA = {
       times: ["10:30 AM", "2:00 PM", "5:30 PM", "9:00 PM"]
     },
     {
-      date: "May 5",
+      date: "May 6",
       times: ["10:00 AM", "1:00 PM", "4:30 PM", "8:00 PM"]
     }
   ]
