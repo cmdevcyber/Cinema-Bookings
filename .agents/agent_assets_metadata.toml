@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "_S6vgQ1TdfbAmP9KS8-BG"
+uri = "file://artifacts/movie-booking/src/assets/images/poster.png"
+type = "image"
+title = "Sci-fi space movie poster"
