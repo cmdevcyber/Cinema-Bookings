@@ -10,16 +10,16 @@ export const MOVIE_DATA = {
   ticketPrice: 14.99,
   showtimes: [
     {
-      date: "Today (Apr 15)",
-      times: ["11:00 AM", "2:30 PM", "6:00 PM", "9:30 PM"]
+      date: "May 1",
+      times: ["10:00 AM", "1:30 PM", "5:00 PM", "9:00 PM"]
     },
     {
-      date: "Tomorrow (Apr 16)",
-      times: ["10:30 AM", "1:00 PM", "4:45 PM", "8:15 PM"]
+      date: "May 2",
+      times: ["11:00 AM", "2:30 PM", "6:30 PM", "9:30 PM"]
     },
     {
-      date: "Apr 17",
-      times: ["12:00 PM", "3:30 PM", "7:00 PM", "10:00 PM"]
+      date: "May 3",
+      times: ["10:30 AM", "2:00 PM", "5:30 PM", "9:00 PM"]
     }
   ]
 };

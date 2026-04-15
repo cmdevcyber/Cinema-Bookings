@@ -23,7 +23,9 @@ export default function Checkout({ selectedShowtime, selectedSeats, onReset }: C
     return null;
   }
 
-  const totalPrice = selectedSeats.length * MOVIE_DATA.ticketPrice;
+  const SEAT_PRICES: Record<string, number> = { A: 18.99, B: 14.99 };
+  const getPriceForSeat = (seatId: string) => SEAT_PRICES[seatId[0]] ?? MOVIE_DATA.ticketPrice;
+  const totalPrice = selectedSeats.reduce((sum, seat) => sum + getPriceForSeat(seat), 0);
   const taxes = totalPrice * 0.08; // 8% fake tax
   const finalTotal = totalPrice + taxes;
 
