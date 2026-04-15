@@ -3,7 +3,7 @@ import { Link, useLocation } from "wouter";
 import { MOVIE_DATA } from "@/lib/movie-data";
 import { Button } from "@/components/ui/button";
 import { Clock, Calendar, Star, Users } from "lucide-react";
-import posterImage from "@/assets/images/poster.png";
+import posterImage from "@assets/Gemini_Generated_Image_g9afbag9afbag9af_1776269050377.png";
 
 interface MovieDetailProps {
   onSelectShowtime: (showtime: { date: string; time: string }) => void;

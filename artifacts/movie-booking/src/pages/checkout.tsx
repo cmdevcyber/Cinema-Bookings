@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { ArrowLeft, Ticket, CheckCircle2, Calendar, MapPin, Clock } from "lucide-react";
-import posterImage from "@/assets/images/poster.png";
+import posterImage from "@assets/Gemini_Generated_Image_g9afbag9afbag9af_1776269050377.png";
 
 interface CheckoutProps {
   selectedShowtime: { date: string; time: string } | null;
